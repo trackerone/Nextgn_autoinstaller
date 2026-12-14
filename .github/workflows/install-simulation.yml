@@ -72,3 +72,4 @@ jobs:
           name: install-simulation-${{ matrix.os }}
           path: .simulation-artifacts/**
           if-no-files-found: ignore
+          retention-days: 7
